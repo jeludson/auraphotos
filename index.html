@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Premium Luxury Photography Studio</title>
+    <meta name="description" content="Award-winning luxury photography studio specializing in editorial fashion, high-end weddings, and cinematic portraits.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <header class="main-header">
+        <a href="#" class="logo">A U R A</a>
+        <nav class="nav-links">
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#before-after" class="nav-link">Craft</a>
+            <a href="#pricing" class="nav-link">Investment</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <div class="burger-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-slideshow">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1920');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=1920');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=1920');"></div>
+        </div>
+        
+        <div class="hero-content parallax-element">
+            <h1 class="reveal-text">AURA STUDIO</h1>
+            <p class="hero-tagline">Capturing Moments That Last Forever</p>
+            <p class="hero-intro">High-end editorial, cinematic wedding storytelling, and haute couture portraiture for visionary clients globally.</p>
+            <div class="hero-ctas">
+                <a href="#gallery" class="btn btn-primary">View Portfolio</a>
+                <a href="#contact" class="btn btn-secondary">Book a Session</a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span class="mouse-wheel"></span>
+            <p>Scroll to Explore</p>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Curated Portfolios</span>
+                <h2>The Master Gallery</h2>
+                <div class="line-dec"></div>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Works</button>
+                <button class="filter-btn" data-filter="weddings">Weddings</button>
+                <button class="filter-btn" data-filter="portraits">Portraits</button>
+                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                <button class="filter-btn" data-filter="travel">Travel</button>
+                <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+
+            <div class="masonry-gallery">
+                <div class="gallery-item item-w2 item-h2" data-category="fashion">
+                    <img data-src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=800" alt="Fashion Editorial" class="lazy-image">
+                    <div class="item-overlay"><span>Editorial VOGUE</span></div>
+                </div>
+                <div class="gallery-item" data-category="weddings">
+                    <img data-src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=600" alt="Wedding Luxury" class="lazy-image">
+                    <div class="item-overlay"><span>The Eternal Veil</span></div>
+                </div>
+                <div class="gallery-item item-h2" data-category="portraits">
+                    <img data-src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600" alt="Cinematic Portrait" class="lazy-image">
+                    <div class="item-overlay"><span>Elegance Monochromatic</span></div>
+                </div>
+                <div class="gallery-item" data-category="travel">
+                    <img data-src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=600" alt="Travel Canvas" class="lazy-image">
+                    <div class="item-overlay"><span>Amalfi Coastlines</span></div>
+                </div>
+                <div class="gallery-item item-w2" data-category="wildlife">
+                    <img data-src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&q=80&w=800" alt="Apex Pride" class="lazy-image">
+                    <div class="item-overlay"><span>Serengeti Monarch</span></div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img data-src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=600" alt="Gala Event" class="lazy-image">
+                    <div class="item-overlay"><span>Met Gala Afterparty</span></div>
+                </div>
+                <div class="gallery-item" data-category="weddings"><img data-src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=600" alt="Wedding" class="lazy-image"><div class="item-overlay"><span>Grand Ballroom</span></div></div>
+                <div class="gallery-item item-h2" data-category="fashion"><img data-src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=600" alt="Fashion" class="lazy-image"><div class="item-overlay"><span>Parisian Summer</span></div></div>
+                <div class="gallery-item" data-category="portraits"><img data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600" alt="Portrait" class="lazy-image"><div class="item-overlay"><span>The Sculptor</span></div></div>
+                <div class="gallery-item item-w2" data-category="travel"><img data-src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=800" alt="Travel" class="lazy-image"><div class="item-overlay"><span>Maldivian Skies</span></div></div>
+                <div class="gallery-item" data-category="wildlife"><img data-src="https://images.unsplash.com/photo-1575550959106-5a7defe28b56?auto=format&fit=crop&q=80&w=600" alt="Wildlife" class="lazy-image"><div class="item-overlay"><span>Glacial Hunt</span></div></div>
+                <div class="gallery-item" data-category="events"><img data-src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=600" alt="Events" class="lazy-image"><div class="item-overlay"><span>Chamber Echoes</span></div></div>
+                <div class="gallery-item item-h2" data-category="weddings"><img data-src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&q=80&w=600" alt="Weddings" class="lazy-image"><div class="item-overlay"><span>Golden Hour Vows</span></div></div>
+                <div class="gallery-item" data-category="fashion"><img data-src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&q=80&w=600" alt="Fashion" class="lazy-image"><div class="item-overlay"><span>Avant-Garde</span></div></div>
+                <div class="gallery-item item-w2" data-category="portraits"><img data-src="https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&q=80&w=800" alt="Portraits" class="lazy-image"><div class="item-overlay"><span>Studio Shadows</span></div></div>
+                <div class="gallery-item" data-category="travel"><img data-src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&q=80&w=600" alt="Travel" class="lazy-image"><div class="item-overlay"><span>Kyoto Temples</span></div></div>
+                <div class="gallery-item" data-category="wildlife"><img data-src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&q=80&w=600" alt="Wildlife" class="lazy-image"><div class="item-overlay"><span>Forest Whimsical</span></div></div>
+                <div class="gallery-item item-h2" data-category="events"><img data-src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80&w=600" alt="Events" class="lazy-image"><div class="item-overlay"><span>Neon Lightwaves</span></div></div>
+                <div class="gallery-item" data-category="weddings"><img data-src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&q=80&w=600" alt="Weddings" class="lazy-image"><div class="item-overlay"><span>Rustic Grace</span></div></div>
+                <div class="gallery-item" data-category="fashion"><img data-src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=600" alt="Fashion" class="lazy-image"><div class="item-overlay"><span>Neon Noir Runways</span></div></div>
+                <div class="gallery-item item-w2" data-category="portraits"><img data-src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=800" alt="Portraits" class="lazy-image"><div class="item-overlay"><span>The Naturalist</span></div></div>
+                <div class="gallery-item" data-category="travel"><img data-src="https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?auto=format&fit=crop&q=80&w=600" alt="Travel" class="lazy-image"><div class="item-overlay"><span>Sahara Gold</span></div></div>
+                <div class="gallery-item" data-category="wildlife"><img data-src="https://images.unsplash.com/photo-1557050543-4b5f4e07e979?auto=format&fit=crop&q=80&w=600" alt="Wildlife" class="lazy-image"><div class="item-overlay"><span>Deep Ocean Blue</span></div></div>
+                <div class="gallery-item item-h2" data-category="events"><img data-src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=600" alt="Events" class="lazy-image"><div class="item-overlay"><span>Unplugged Strings</span></div></div>
+                <div class="gallery-item" data-category="fashion"><img data-src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=600" alt="Fashion Runway" class="lazy-image"><div class="item-overlay"><span>Runway Reflections</span></div></div>
+                <div class="gallery-item item-w2" data-category="travel"><img data-src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=800" alt="Travel Destination" class="lazy-image"><div class="item-overlay"><span>Voyage Lumière</span></div></div>
+                <div class="gallery-item" data-category="portraits"><img data-src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=600" alt="Portrait Closeup" class="lazy-image"><div class="item-overlay"><span>Moody Portrait</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <span class="lightbox-arrow lightbox-prev">&#10094;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged view">
+        <span class="lightbox-arrow lightbox-next">&#10095;</span>
+    </div>
+
+    <section id="about" class="about-section reveal">
+        <div class="container split-screen">
+            <div class="about-image-wrapper">
+                <img data-src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&q=80&w=800" alt="Lead Photographer Profile" class="lazy-image profile-pic">
+                <div class="frame-accent"></div>
+            </div>
+            <div class="about-content">
+                <span class="subtitle">The Visionary</span>
+                <h2>Behind The Lens</h2>
+                <p>AURA was founded by veteran fine-art photographer Julian Sterling. Capturing fashion iconographies, global elite weddings, and commercial milestones with high editorial contrast and modern cinematic textures.</p>
+                <p>We blend computational framing with traditional analog visual theories to preserve moments as bespoke archival art installations.</p>
+                
+                <div class="experience-counters">
+                    <div class="counter-box">
+                        <span class="counter-number" data-target="500">0</span><span class="plus">+</span>
+                        <p class="counter-label">Projects Completed</p>
+                    </div>
+                    <div class="counter-box">
+                        <span class="counter-number" data-target="10">0</span><span class="plus">+</span>
+                        <p class="counter-label">Years Experience</p>
+                    </div>
+                    <div class="counter-box">
+                        <span class="counter-number" data-target="100">0</span><span class="plus">+</span>
+                        <p class="counter-label">Happy Clients</p>
+                    </div>
+                    <div class="counter-box">
+                        <span class="counter-number" data-target="50">0</span><span class="plus">+</span>
+                        <p class="counter-label">Global Awards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Bespoke Offerings</span>
+                <h2>Our Editorial Offerings</h2>
+                <div class="line-dec"></div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card glassmorphism">
+                    <div class="service-icon"><i class="fa-solid fa-gavel"></i></div>
+                    <h3>Wedding Photography</h3>
+                    <p>Cinematic coverage of high-luxury weddings. Complete physical archival albums and editorial styling support.</p>
+                    <span class="price">From ₹1,50,000</span>
+                    <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h3>Pre-Wedding Shoots</h3>
+                    <p>Conceptual storytelling at high-end destination spots across the world with cinematic narrative designs.</p>
+                    <span class="price">From ₹95,000</span>
+                    <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon"><i class="fa-solid fa-shirt"></i></div>
+                    <h3>Fashion Photography</h3>
+                    <p>Lookbooks, magazine editorials, and commercial runway coverages curated with vanguard aesthetics.</p>
+                    <span class="price">From ₹2,00,000</span>
+                    <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+                    <h3>Event Coverage</h3>
+                    <p>Discreet, documentary-style luxury event archiving for corporate galas, exclusive functions, and private launches.</p>
+                    <span class="price">From ₹1,20,000</span>
+                    <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon"><i class="fa-solid fa-cube"></i></div>
+                    <h3>Product Photography</h3>
+                    <p>High-fidelity studio macro captures for luxury jewelry brands, watchmakers, and premium art collections.</p>
+                    <span class="price">From ₹80,000</span>
+                    <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon"><i class="fa-solid fa-helicopter"></i></div>
+                    <h3>Drone Photography</h3>
+                    <p>Ultra HD aerial documentation using cinema-grade drone platforms for estates and large architectural fields.</p>
+                    <span class="price">From ₹75,000</span>
+                    <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="before-after" class="before-after-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">The Art of Grading</span>
+                <h2>Raw Precision vs Final Vision</h2>
+                <div class="line-dec"></div>
+            </div>
+
+            <div class="sliders-wrapper-container">
+                <div class="comparison-slider-instance">
+                    <div class="slider-wrapper">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=60&w=1200" alt="After Color Grading" class="img-after">
+                        <div class="img-before-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&sat=-100&q=40&w=1200" alt="Before Color Grading" class="img-before">
+                        </div>
+                        <input type="range" min="0" max="100" value="50" class="slider-input" aria-label="Image comparison range slider">
+                        <div class="slider-handle"></div>
+                    </div>
+                    <p class="slider-caption">Editorial Portrait Enhancement</p>
+                </div>
+
+                <div class="comparison-slider-instance">
+                    <div class="slider-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=60&w=1200" alt="After Color Grading" class="img-after">
+                        <div class="img-before-wrapper">
+                            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&sat=-80&contrast=70&q=40&w=1200" alt="Before Color Grading" class="img-before">
+                        </div>
+                        <input type="range" min="0" max="100" value="50" class="slider-input" aria-label="Image comparison range slider">
+                        <div class="slider-handle"></div>
+                    </div>
+                    <p class="slider-caption">Luxury Ceremony Ambient Tuning</p>
+                </div>
+
+                <div class="comparison-slider-instance">
+                    <div class="slider-wrapper">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=60&w=1200" alt="After Color Grading" class="img-after">
+                        <div class="img-before-wrapper">
+                            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&sat=-100&q=40&w=1200" alt="Before Color Grading" class="img-before">
+                        </div>
+                        <input type="range" min="0" max="100" value="50" class="slider-input" aria-label="Image comparison range slider">
+                        <div class="slider-handle"></div>
+                    </div>
+                    <p class="slider-caption">High-Contrast Destination Grading</p>
+                </div>
+
+                <div class="comparison-slider-instance">
+                    <div class="slider-wrapper">
+                        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&q=60&w=1200" alt="After Color Grading" class="img-after">
+                        <div class="img-before-wrapper">
+                            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&sat=-90&exposure=-10&q=40&w=1200" alt="Before Color Grading" class="img-before">
+                        </div>
+                        <input type="range" min="0" max="100" value="50" class="slider-input" aria-label="Image comparison range slider">
+                        <div class="slider-handle"></div>
+                    </div>
+                    <p class="slider-caption">Wildlife Deep-Shadow Dynamics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-section reveal">
+        <div class="container">
+            <div class="testimonial-carousel-wrapper">
+                <div class="testimonial-track">
+                    <div class="testimonial-slide glassmorphism">
+                        <div class="client-meta">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Client Avatar" class="client-avatar">
+                            <div>
+                                <h4>Vikram Rathore</h4>
+                                <p>Industrialist</p>
+                            </div>
+                        </div>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="testimonial-text">"Julian did not just document our family estate gala; he sculpted cinematic imagery out of candid glances. The print edition looks phenomenal on our showroom gallery tables."</p>
+                    </div>
+
+                    <div class="testimonial-slide glassmorphism">
+                        <div class="client-meta">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="Client Avatar" class="client-avatar">
+                            <div>
+                                <h4>Alexandra Dubois</h4>
+                                <p>Vogue Paris Coordinator</p>
+                            </div>
+                        </div>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="testimonial-text">"Flawless understanding of lighting dynamic and fast-moving backstages. AURA behaves exactly like an elite artistic partner rather than a utility crew."</p>
+                    </div>
+
+                    <div class="testimonial-slide glassmorphism">
+                        <div class="client-meta">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="Client Avatar" class="client-avatar">
+                            <div>
+                                <h4>Meera & Kabir</h4>
+                                <p>Luxury Destination Clients</p>
+                            </div>
+                        </div>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="testimonial-text">"Our lake Como wedding images feel surreal yet completely authentic. The team was unobtrusive, highly specialized, and delivered absolute world-class results."</p>
+                    </div>
+                </div>
+                <div class="carousel-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="awards-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Global Laurels</span>
+                <h2>Decorated History</h2>
+                <div class="line-dec"></div>
+            </div>
+            
+            <div class="awards-timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content glassmorphism">
+                        <span class="year">2025</span>
+                        <h4>Winner - International Photography Awards (IPA)</h4>
+                        <p>Awarded overall First Place in Editorial & Fine Art Category for 'Urban Architecture Shadows'.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content glassmorphism">
+                        <span class="year">2024</span>
+                        <h4>Featured Exhibition - Paris Photo Festival</h4>
+                        <p>Showcased full monochrome portrait series tracking traditional global textile craftsmen.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content glassmorphism">
+                        <span class="year">2023</span>
+                        <h4>Vogue Creative Vanguard Recognition</h4>
+                        <p>Named within top 5 luxury commercial portrait design teams running luxury visual pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Our Methodology</span>
+                <h2>The Archival Process</h2>
+                <div class="line-dec"></div>
+            </div>
+
+            <div class="process-steps">
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <h4>Consultation</h4>
+                    <p>Aligning lookbooks, styling templates, framing visions, and asset locations.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <h4>Planning</h4>
+                    <p>Securing high-tier logistics, backup equipment arrays, and custom set designs.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <h4>Shooting</h4>
+                    <p>Directing composition with premium camera matrices and cinematic lighting grids.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">04</div>
+                    <h4>Editing</h4>
+                    <p>Bespoke manual color grading, high-end cleanups, and dynamic balancing profiles.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">05</div>
+                    <h4>Delivery</h4>
+                    <p>Online private luxury portals combined with signature wooden-boxed print frames.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="instagram-wall-section">
+        <div class="wall-title-box">
+            <h3>THE VISUAL REALM</h3>
+            <p>Infinite Uncurated Vignettes</p>
+        </div>
+        <div class="infinite-scroll-container">
+            <div class="scroll-track-horizontal">
+                <div class="wall-item w-v1"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v2"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v3"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v1"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v2"><img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v3"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v1"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v2"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v3"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v1"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v2"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v3"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v1"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v2"><img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v3"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v1"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v2"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+                <div class="wall-item w-v3"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=40&w=400" alt="Wall piece"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-showcase-section reveal">
+        <div class="video-background-mock">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=1920" alt="Video Placeholder" class="video-poster">
+            <div class="video-overlay">
+                <button class="play-btn-circle" id="videoPlayTrigger" aria-label="Play Reel Container">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+                <h3>PLAY REEL</h3>
+                <p>Cinema Reel 2026: Italy & Paris Haute-Story</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-banner">
+        <div class="container stats-flex">
+            <div class="stat-unit">
+                <span class="counter-number" data-target="1000">0</span><span>+</span>
+                <p>Photos Delivered</p>
+            </div>
+            <div class="stat-unit">
+                <span class="counter-number" data-target="500">0</span><span>+</span>
+                <p>Premium Clients</p>
+            </div>
+            <div class="stat-unit">
+                <span class="counter-number" data-target="50">0</span><span>+</span>
+                <p>Destinations Reached</p>
+            </div>
+            <div class="stat-unit">
+                <span class="counter-number" data-target="15">0</span><span>+</span>
+                <p>Years Excellence</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Investment Plans</span>
+                <h2>Transparent Premium Packages</h2>
+                <div class="line-dec"></div>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="price-card glassmorphism">
+                    <h3>Basic Collection</h3>
+                    <div class="card-cost">₹1,00,000</div>
+                    <ul class="card-features">
+                        <li><i class="fa-solid fa-check"></i> 4 Hours Active Continuous Coverage</li>
+                        <li><i class="fa-solid fa-check"></i> 100 Hand-Edited Master Frames</li>
+                        <li><i class="fa-solid fa-check"></i> Direct Digital Cloud Gallery Delivery</li>
+                        <li><i class="fa-solid fa-xmark close-icon"></i> Physical Custom Art Book Album</li>
+                        <li><i class="fa-solid fa-xmark close-icon"></i> Drone Cinematography Array</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Select Plan</a>
+                </div>
+
+                <div class="price-card glassmorphism premium-highlight">
+                    <div class="badge">Most Requested</div>
+                    <h3>Premium Collection</h3>
+                    <div class="card-cost">₹2,20,000</div>
+                    <ul class="card-features">
+                        <li><i class="fa-solid fa-check"></i> 8 Hours High-Fidelity Coverage</li>
+                        <li><i class="fa-solid fa-check"></i> 300 Hand-Edited Master Frames</li>
+                        <li><i class="fa-solid fa-check"></i> Fine-Art Archival Album Included</li>
+                        <li><i class="fa-solid fa-check"></i> Dual Perspective Photographers</li>
+                        <li><i class="fa-solid fa-xmark close-icon"></i> Drone Cinematography Array</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Select Plan</a>
+                </div>
+
+                <div class="price-card glassmorphism">
+                    <h3>Luxury Universe</h3>
+                    <div class="card-cost">₹4,50,000</div>
+                    <ul class="card-features">
+                        <li><i class="fa-solid fa-check"></i> Full Day Unlimited Timeline Cover</li>
+                        <li><i class="fa-solid fa-check"></i> Unlimited Master Frame Generations</li>
+                        <li><i class="fa-solid fa-check"></i> Dual Signature Premium Leather Albums</li>
+                        <li><i class="fa-solid fa-check"></i> Premium Cinema-Grade Drone Matrices</li>
+                        <li><i class="fa-solid fa-check"></i> Direct Destination Travel Included</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section reveal">
+        <div class="container small-container">
+            <div class="section-header">
+                <span class="subtitle">Inquiries Clarified</span>
+                <h2>Frequently Asked Questions</h2>
+                <div class="line-dec"></div>
+            </div>
+
+            <div class="accordion-wrapper">
+                <div class="accordion-item">
+                    <button class="accordion-trigger">How far in advance should we secure booking timelines? <span class="icon"></span></button>
+                    <div class="accordion-content">
+                        <p>We typically book luxury wedding sets 6 to 12 months in advance due to strict global seasonal alignments. High-fashion lookbooks require an average of 4 weeks lead time setup.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger">What is the standard turnaround pipeline for master files? <span class="icon"></span></button>
+                    <div class="accordion-content">
+                        <p>A digital preview set of 15 master edits arrives within 72 hours of your date. The complete sorted, graded raw vault and final curated archives are delivered securely within 6 to 8 weeks.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger">Do you execute manual cosmetic retouches or rely on neural AI systems? <span class="icon"></span></button>
+                    <div class="accordion-content">
+                        <p>Every chosen image undergoes structural manual color grading and classical micro-contrast dodge/burn layouts. We do not apply heavy artificial neural generative modifications, maintaining classical texture integrity.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger">Are logistical international travel itineraries handled by your studio team? <span class="icon"></span></button>
+                    <div class="accordion-content">
+                        <p>For the Luxury Universe plan, core flight structures are completely managed inside the quote. For custom packages, standard accommodation and business flight extensions are billed transparently.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section reveal">
+        <div class="container split-screen">
+            <div class="contact-form-wrapper glassmorphism">
+                <h3>Commission a Capture Session</h3>
+                <p>Let us transform fleeting encounters into lasting archival architecture.</p>
+                <form id="portfolio-contact-form" autocomplete="off">
+                    <div class="form-group">
+                        <input type="text" id="form-name" required placeholder=" ">
+                        <label for="form-name">Your Full Name</label>
+                        <span class="err-msg">Name field cannot stand empty.</span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="email" id="form-email" required placeholder=" ">
+                            <label for="form-email">Email Address</label>
+                            <span class="err-msg">Please input a valid email configuration.</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="form-phone" required placeholder=" ">
+                            <label for="form-phone">Phone Coordinate</label>
+                            <span class="err-msg">Enter a valid phone number.</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <select id="form-event-type" required>
+                            <option value="" disabled selected hidden>Select Editorial Category</option>
+                            <option value="wedding">Luxury Wedding</option>
+                            <option value="fashion">Fashion Lookbook</option>
+                            <option value="portrait">Private Portraiture</option>
+                            <option value="other">Commercial / Alternative</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="form-message" rows="5" required placeholder=" "></textarea>
+                        <label for="form-message">Outline the Artistic Vision</label>
+                        <span class="err-msg">Please write down operational parameters.</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">Transmit Request</button>
+                    <div class="success-message" id="formSuccessAlert">Your submission was received. A creative agent will contact you within 12 hours.</div>
+                </form>
+            </div>
+
+            <div class="location-info-wrapper">
+                <div class="map-placeholder-box">
+                    <div class="simulated-map">
+                        <i class="fa-solid fa-location-dot map-pin"></i>
+                        <span>AURA HQ - South Mumbai Flagship</span>
+                    </div>
+                </div>
+                
+                <div class="location-details">
+                    <h4>Studio Bases</h4>
+                    <p><i class="fa-solid fa-map-location-dot"></i> Level 4, The Grand Atelier Building, Colaba, Mumbai - 400005</p>
+                    <p><i class="fa-solid fa-clock"></i> <strong>Hours:</strong> Tuesday – Sunday (11:00 AM – 08:00 PM)</p>
+                    <p><i class="fa-solid fa-earth-americas"></i> <strong>Available Hubs:</strong> Mumbai | Paris | Milan | Kyoto</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>A U R A</h2>
+                <p>Fine Art & Editorial High-Luxury Photography</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#hero">Home</a>
+                <a href="#gallery">The Gallery</a>
+                <a href="#about">The Vision</a>
+                <a href="#services">Investment Modules</a>
+            </div>
+            <div class="footer-socials">
+                <h4>Digital Ecosystem</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram Profile"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Vero Profile"><i class="fa-brands fa-vimeo-v"></i></a>
+                    <a href="#" aria-label="Pinterest Boards"><i class="fa-brands fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="LinkedIn Network"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-newsletter">
+                <h4>The Gazette</h4>
+                <p>Subscribe to receive studio availability windows and private collection releases.</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email Address" aria-label="Newsletter email input field">
+                    <button aria-label="Submit email entry"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Studio. All Rights Preserved. Designed for Creative Excellence.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
